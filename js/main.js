@@ -110,12 +110,12 @@
         encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
       window.location.href = href;
       var msg = document.getElementById(msgId);
-      if (msg) msg.textContent = "Thank you! Your email app should now open with your message addressed to our admissions office. We respond within one school day — or call +254 708 075056.";
+      if (msg) msg.textContent = "Thank you! Your email app should now open with your message to our school. We call you back fast — or call 0795 478 610 / 0723 105 159.";
       form.reset();
     });
   }
-  wireMailForm("enquiryForm", "enquiryMsg", "Admission Enquiry — Mnarani JSS Website");
-  wireMailForm("tourForm", "tourMsg", "Campus Tour Booking — Mnarani JSS Website");
+  wireMailForm("enquiryForm", "enquiryMsg", "Admission Enquiry — Mnarani Website");
+  wireMailForm("tourForm", "tourMsg", "School Visit Booking — Mnarani Website");
 
   /* Min date = today for tour booking */
   var tdate = document.getElementById("tdate");
